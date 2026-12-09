@@ -9,6 +9,7 @@ Need something like this for your own files? Order on Fiverr or see
 | `merge_spreadsheets.py` | Merges every Excel and CSV file in a folder into one Excel file and marks where each row came from. |
 | `bulk_rename.py` | Renames many files at once: prefix, numbering, text replace, or photos by date taken. Has a safe `--dry-run`. |
 | `pdf_tables_to_excel.py` | Pulls all tables out of a PDF into an Excel file, one sheet per table. |
+| `resize_images.py` | Shrinks and converts many photos at once (WebP, JPG or PNG) for websites and e-mail, fixes phone rotation and shows how much space was saved. |
 
 ## How to run
 
@@ -16,7 +17,7 @@ Need something like this for your own files? Order on Fiverr or see
 2. Install the libraries:
 
    ```
-   pip install pandas openpyxl pdfplumber
+   pip install pandas openpyxl pdfplumber pillow
    ```
 
 3. Run a script, for example:
@@ -25,6 +26,7 @@ Need something like this for your own files? Order on Fiverr or see
    python merge_spreadsheets.py my_folder merged.xlsx
    python bulk_rename.py photos --prefix "trip_" --number --dry-run
    python pdf_tables_to_excel.py invoice.pdf tables.xlsx
+   python resize_images.py photos photos_web --max 1600
    ```
 
 Every script prints help when run without arguments.
