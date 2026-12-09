@@ -10,6 +10,7 @@ Need something like this for your own files? Order on Fiverr or see
 | `bulk_rename.py` | Renames many files at once: prefix, numbering, text replace, or photos by date taken. Has a safe `--dry-run`. |
 | `pdf_tables_to_excel.py` | Pulls all tables out of a PDF into an Excel file, one sheet per table. |
 | `resize_images.py` | Shrinks and converts many photos at once (WebP, JPG or PNG) for websites and e-mail, fixes phone rotation and shows how much space was saved. |
+| `clean_table.py` | Cleans a messy Excel or CSV table: removes empty rows, extra spaces and duplicates, unifies e-mails, phone numbers and dates, and prints a report. |
 
 ## How to run
 
@@ -27,6 +28,7 @@ Need something like this for your own files? Order on Fiverr or see
    python bulk_rename.py photos --prefix "trip_" --number --dry-run
    python pdf_tables_to_excel.py invoice.pdf tables.xlsx
    python resize_images.py photos photos_web --max 1600
+   python clean_table.py contacts.xlsx clean.xlsx --dedupe-on email
    ```
 
 Every script prints help when run without arguments.
